@@ -1,5 +1,8 @@
 Welcome to the aspis4j wiki!
 
-## Adding a chemical
+## Users
+Aspis4j is designed so that anybody can add data to the graph. 
 
-## Adding a relationship
+### Add a Node
+
+### Add a relationship
