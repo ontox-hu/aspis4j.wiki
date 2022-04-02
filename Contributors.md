@@ -1,6 +1,4 @@
-## Contributors
-
-### Modifying the graph database
+# GraphDB
 Currently the schema is defined at [src/neo4j_store.py](https://github.com/ontox-hu/aspis4j/blob/main/src/neo4j_store.py). 
 
 #### Add A Node Label
@@ -24,4 +22,5 @@ class Compound(BaseModel):
     translocated_from = RelatedTo('Compound','translocated_from')
 ```
 Properties of the compound class ([neo4j_store.py#L104](https://github.com/ontox-hu/aspis4j/blob/main/src/neo4j_store.py#L104))
-### Modifying the graphql queries
+
+# GraphQL
