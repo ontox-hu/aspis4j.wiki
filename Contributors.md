@@ -1,4 +1,4 @@
-# GraphDB
+## GraphDB
 Currently the schema is defined at [src/neo4j_store.py](https://github.com/ontox-hu/aspis4j/blob/main/src/neo4j_store.py). 
 
 #### Add A Node Label
@@ -23,4 +23,5 @@ class Compound(BaseModel):
 ```
 Properties of the compound class ([neo4j_store.py#L104](https://github.com/ontox-hu/aspis4j/blob/main/src/neo4j_store.py#L104))
 
-# GraphQL
+## GraphQL
+Aspis4J might become a federated graphql server. This project uses the python graphene package to define graphql. To modify the graphql server you could update https://github.com/ontox-hu/aspis4j/blob/main/src/schema.py. 
